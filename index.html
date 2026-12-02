@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>내 운명의 트위스테 캐릭터는 누구!?</title>
+<style>
+:root{--bg:#0b0a0f;--fg:#ece6d6;--gold:#d4af37;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html,body{height:100%;margin:0}
+body{background:radial-gradient(ellipse at 50% 20%,#241a33 0%,var(--bg) 65%);color:var(--fg);font-family:"Noto Serif KR","Nanum Myeongjo",Georgia,serif;display:flex;align-items:center;justify-content:center;text-align:center}
+main{padding:24px;max-width:420px;width:100%}
+h1{font-size:1.2rem;line-height:1.4;margin:0 0 28px;color:var(--gold);letter-spacing:.02em;text-shadow:0 0 18px rgba(212,175,55,.35)}
+a.go{display:block;width:60%;margin:0 auto;background:var(--gold);color:#000;text-decoration:none;font-size:1rem;font-weight:700;padding:13px;border-radius:6px;border:2px solid #f0d878;box-shadow:0 0 22px rgba(212,175,55,.35)}
+a.go:active{transform:scale(.98)}
+</style>
+</head>
+<body>
+<main>
+<h1>내 운명의 트위스테 캐릭터는 누구!?</h1>
+<a class="go" id="go" href="https://namu.wiki/" target="_blank" rel="noopener">시작</a>
+</main>
+<script>
+var names=["리들 로즈하트","에이스 트라폴라","트레이 클로버","케이터 다이아몬드","듀스 스페이드","레오나 킹스칼라","라기 부치","잭 하울","아즐 아셴그로토","제이드 리치","플로이드 리치","카림 알 아짐","쟈밀 바이퍼","빌 셴하이트","에펠 펠미에","루크 헌트","이데아 슈라우드","오르토 슈라우드","말레우스 드라코니아","실버(디즈니 트위스티드 원더랜드)","세벡 지그볼트","릴리아 반루즈","디어 크로울리","그림(디즈니 트위스티드 원더랜드)","애슈턴 바르가스","데이비스 크루웰","모제스 트레인","로로 프랑"];
+var a=document.getElementById("go");
+a.addEventListener("click",function(){
+  var n=names[Math.floor(Math.random()*names.length)];
+  a.href="https://namu.wiki/go/"+encodeURIComponent(n);
+});
+</script>
+</body>
+</html>
